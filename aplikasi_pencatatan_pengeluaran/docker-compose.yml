@@ -1,0 +1,9 @@
+services:
+  pencatatan-pengeluaran:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - expense_data:/data
+volumes:
+  expense_data:
