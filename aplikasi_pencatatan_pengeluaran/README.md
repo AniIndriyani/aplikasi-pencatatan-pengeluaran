@@ -1,5 +1,9 @@
 # Aplikasi Pencatatan Pengeluaran
 
+**Nama:** (Ani Indriyani) | **NPM:** (2371020055) | **Kelas:** (7E)
+**Repositori GitHub:** (https://github.com/AniIndriyani/aplikasi-pencatatan-pengeluaran/tree/main/aplikasi_pencatatan_pengeluaran)
+**Video Tutorial:** (https://drive.google.com/drive/folders/1YgTWxbV4pRIAGKuqynULN0gwHRzLgjZs)
+
 Aplikasi web sederhana menggunakan Python Flask dan SQLite. Fitur: tambah dan hapus pengeluaran, daftar transaksi, total pengeluaran, serta REST API JSON.
 
 ## Menjalankan secara lokal
